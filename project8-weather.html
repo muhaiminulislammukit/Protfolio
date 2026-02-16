@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Weather Forecast Application</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Segoe UI';
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f1f5f9
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 3px solid #eab308;
+            margin-bottom: 40px
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #eab308
+        }
+
+        h2 {
+            color: #eab308
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px
+        }
+
+        .card {
+            background: rgba(255, 255, 255, .05);
+            border: 2px solid #eab308;
+            border-radius: 15px;
+            padding: 30px
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(234, 179, 8, .2)
+        }
+
+        .features li {
+            padding: 8px 0;
+            color: #e2e8f0
+        }
+
+        li:before {
+            content: "✓ ";
+            color: #eab308;
+            margin-right: 10px
+        }
+
+        .tech {
+            background: rgba(234, 179, 8, .2);
+            color: #eab308;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: .85rem
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            border: 2px solid #eab308;
+            color: #eab308;
+            margin-top: 10px
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container"><a href="index.html" style="color:#eab308;text-decoration:none">← Back</a>
+        <header>
+            <h1><i class="fas fa-cloud-sun"></i> Weather Forecast Application</h1>
+            <p style="color:#94a3b8">Real-time Weather Forecasting with Alerts</p>
+        </header>
+        <div class="project-grid">
+            <div class="card">
+                <h2>🌤️ Features</h2>
+                <ul class="features">
+                    <li>Real-time weather data</li>
+                    <li>14-day forecast</li>
+                    <li>Location-based</li>
+                    <li>Weather alerts</li>
+                    <li>Dark/Light theme</li>
+                    <li>Search cities</li>
+                </ul>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:15px"><span class="tech">Vue.js</span><span
+                        class="tech">API</span><span class="tech">Geolocation</span></div>
+            </div>
+            <div class="card">
+                <h2>📱 Interface</h2>
+                <ul class="features">
+                    <li>Current weather display</li>
+                    <li>Hourly forecast</li>
+                    <li>Temperature trends</li>
+                    <li>Humidity/Wind data</li>
+                    <li>UV index</li>
+                    <li>Sunrise/Sunset times</li>
+                </ul><a href="https://github.com/muhaiminulislammukit" class="btn">GitHub</a>
+            </div>
+        </div>
+        <footer style="text-align:center;padding:40px 20px;border-top:2px solid #eab308;color:#94a3b8">
+            <p><strong>MD Muhaiminul Islam Mukit</strong><br>📧 mukit4073@gmail.com</p>
+        </footer>
+    </div>
+</body>
+
+</html>

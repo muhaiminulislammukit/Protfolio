@@ -1,0 +1,90 @@
+C:\Users\Lenovo\OneDrive\Desktop\profullo\Quick Image Setup Guide
+========================
+
+Your image is currently showing a green placeholder. To display your actual profile photo, follow these steps:
+
+📸 HOW TO ADD YOUR PROFILE IMAGE:
+
+Method 1: WINDOWS EXPLORER (Easiest)
+=====================================
+1. You have a profile image attached in the chat
+2. Right-click on the image and select "Save image as..."
+3. Navigate to: C:\Users\Lenovo\OneDrive\Desktop\profullo\
+4. Rename the file to: profile.jpg (exactly this name)
+5. Click Save
+6. Refresh your browser (Press F5 or Ctrl+R)
+
+Method 2: COPY FROM FILES
+==========================
+1. If you already have the image file somewhere:
+2. Copy it to: C:\Users\Lenovo\OneDrive\Desktop\profullo\
+3. Rename it to: profile.jpg
+4. Refresh your browser
+
+Method 3: DRAG & DROP
+=====================
+1. Open Windows Explorer
+2. Navigate to: C:\Users\Lenovo\OneDrive\Desktop\profullo\
+3. Drag and drop your image into this folder
+4. Rename to: profile.jpg
+5. Refresh your browser
+
+⚠️ IMPORTANT REQUIREMENTS:
+==========================
+✓ Filename MUST BE: profile.jpg
+✓ File location: Same folder as index.html
+✓ Supported formats: .jpg, .jpeg, .png (but save as .jpg for now)
+✓ Recommended size: 350x400px (portrait)
+✓ Can be any size, but portrait aspect ratio looks best
+
+🔍 HOW TO VERIFY IT WORKED:
+============================
+1. Refresh your browser (F5)
+2. The green placeholder will be replaced with your actual photo
+3. You'll see a green border around your image
+4. There will be a glowing effect around your photo
+
+📁 YOUR PORTFOLIO FOLDER CONTENTS:
+==================================
+C:\Users\Lenovo\OneDrive\Desktop\profullo\
+├── index.html          ✓ Main website
+├── styles.css          ✓ Styling
+├── script.js           ✓ Interactivity
+├── profile.jpg         ← ADD THIS (your image)
+├── README.md           ✓ Documentation
+└── setup-guide.md      ✓ Setup instructions
+
+🆘 TROUBLESHOOTING:
+===================
+
+Q: Image still not showing?
+A: 
+  - Make sure filename is EXACTLY "profile.jpg" (lowercase, with .jpg)
+  - Check that it's in the same folder as index.html
+  - Hard refresh: Ctrl+Shift+R or Ctrl+F5
+  - Clear browser cache
+
+Q: Image looks distorted?
+A:
+  - Try a square or portrait format image
+  - Recommended size: 350x400px
+  - The CSS will automatically crop it to fit
+
+Q: What if I don't have the image yet?
+A:
+  - The placeholder will show as a green circle with green ellipse
+  - It looks professional and will work fine temporarily
+  - Just replace it anytime by saving profile.jpg later
+  - The image will auto-load when you add it
+
+✅ CURRENT STATUS:
+==================
+Portfolio: ✓ COMPLETE
+Placeholder: ✓ SHOWING (green avatar)
+Image auto-detection: ✓ ACTIVE
+Ready to deploy: ✓ YES
+
+Once you add profile.jpg, everything will be perfect!
+
+---
+Last Updated: February 16, 2026

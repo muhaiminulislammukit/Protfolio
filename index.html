@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Muhaiminul Islam Mukit - Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Mukit</span>
+                <span class="logo-accent">Dev</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <div class="hero-image-placeholder">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="70" r="35" fill="#22c55e" />
+                        <ellipse cx="100" cy="150" rx="50" ry="50" fill="#22c55e" />
+                    </svg>
+                </div>
+                <img src="profile.png" alt="MD Muhaiminul Islam Mukit" class="hero-image" id="profileImg">
+                <div class="image-glow"></div>
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-word">MD</span>
+                    <span class="title-word">Muhaiminul</span>
+                    <span class="title-word">Islam</span>
+                    <span class="title-word">Mukit</span>
+                </h1>
+                <div class="hero-subtitle-container">
+                    <p class="hero-subtitle typing-effect" style="animation-delay: 0.5s;">I am a Software Engineer</p>
+                    <p class="hero-subtitle typing-effect" style="animation-delay: 4s;">AI/ML Developer</p>
+                    <p class="hero-subtitle typing-effect" style="animation-delay: 7.5s;">Backend Developer</p>
+                    <p class="hero-subtitle typing-effect" style="animation-delay: 11s;">Full Stack Web Developer</p>
+                </div>
+                <div class="hero-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>01823191170</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>muhaiminulislammukit@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Dhaka, Bangladesh</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View My Work</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Results-driven Computer Science & Engineering student with 5+ years of experience in IT support,
+                        networking, and technical operations, now focused on Software Engineering, Artificial
+                        Intelligence, Machine Learning, and Cybersecurity.</p>
+                    <p>Strong foundation in programming (C, C++, Python), full-stack web development (MERN), cloud
+                        computing (AWS basics), and security fundamentals. Experienced in real-world IT infrastructure,
+                        system troubleshooting, and server/network management.</p>
+                    <p>Passionate about building scalable software solutions, AI-driven systems, and secure applications
+                        that make a real-world impact.</p>
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <h3>5+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="highlight">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="highlight">
+                            <h3>4</h3>
+                            <p>Club Memberships</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="floating-box box-1"></div>
+                    <div class="floating-box box-2"></div>
+                    <div class="floating-box box-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Programming -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Programming</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <!-- AI/ML -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI / ML</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Data Preprocessing</span>
+                        <span class="skill-tag">Neural Networks</span>
+                        <span class="skill-tag">Python ML</span>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Ethical Hacking</span>
+                        <span class="skill-tag">Network Security</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Vulnerability Assessment</span>
+                    </div>
+                </div>
+
+                <!-- Cloud & DevOps -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud & DevOps</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Deployment</span>
+                        <span class="skill-tag">Docker (Basic)</span>
+                    </div>
+                </div>
+
+                <!-- IT & Networking -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>IT & Networking</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">LAN/WAN</span>
+                        <span class="skill-tag">Server Monitoring</span>
+                        <span class="skill-tag">Windows Admin</span>
+                        <span class="skill-tag">CCTV</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Junior Software Developer</h3>
+                        <p class="company">Bdcalling IT Ltd. <span class="date">2024 – 2025</span></p>
+                        <ul>
+                            <li>Developed and maintained web applications</li>
+                            <li>Assisted in backend logic implementation</li>
+                            <li>Worked on debugging and QA testing</li>
+                            <li>Collaborated with development team for feature enhancement</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>IT Support Specialist</h3>
+                        <p class="company">Popular Group <span class="date">2023 – 2025</span></p>
+                        <ul>
+                            <li>Managed office IT infrastructure</li>
+                            <li>Network troubleshooting (LAN/WAN/WiFi)</li>
+                            <li>Server & backup management</li>
+                            <li>ERP software support and CCTV maintenance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>SEO & Digital Marketing Specialist</h3>
+                        <p class="company">Freelance <span class="date">2020 – 2023</span></p>
+                        <ul>
+                            <li>SEO & SEM campaign management</li>
+                            <li>Social media marketing</li>
+                            <li>Web analytics & optimization</li>
+                            <li>Content strategy implementation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project1-ai-prediction.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Python ML</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI-Based Student Result Prediction System</h3>
+                        <p>Intelligent prediction system using Machine Learning models to forecast student performance
+                            based on historical data, with comprehensive data preprocessing and model evaluation.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>Pandas</span>
+                            <span>Scikit-learn</span>
+                        </div>
+                        <div class="project-features">⭐ Data Visualization | Model Training | Accuracy: 92%</div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project2-ecommerce.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">MERN</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Full Stack E-Commerce Platform</h3>
+                        <p>Complete e-commerce solution with user authentication, admin dashboard, product management,
+                            shopping cart, and integrated payment gateway for seamless online shopping.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Payment API</span>
+                        </div>
+                        <div class="project-features">💳 Payment Integration | Admin Panel | 500+ Products</div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project3-monitoring.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Node.js</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Network Monitoring Dashboard</h3>
+                        <p>Real-time system monitoring application for tracking server health, network performance, and
+                            system resources with live updates and comprehensive log management.</p>
+                        <div class="project-tech">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>Socket.io</span>
+                            <span>Real-time Data</span>
+                        </div>
+                        <div class="project-features">📊 Real-time Analytics | CPU/Memory Monitoring | Alerts</div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project4-vulnerability.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Cybersecurity</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Cybersecurity Vulnerability Scanner</h3>
+                        <p>Python-based security tool for network vulnerability assessment, port scanning, basic
+                            vulnerability detection, and automated report generation for security audits.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Port Scanning</span>
+                            <span>Security Analysis</span>
+                            <span>Report Generation</span>
+                        </div>
+                        <div class="project-features">🔒 Port Scanning | Vulnerability Check | PDF Reports</div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project5-portfolio.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Web</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>Responsive portfolio showcasing projects, skills, and experience with modern design
+                            principles, smooth animations, and easy resume access for potential employers.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>CSS3</span>
+                            <span>Responsive Design</span>
+                            <span>Animations</span>
+                        </div>
+                        <div class="project-features">🌟 Smooth Animations | Mobile Responsive | SEO Optimized</div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project6-taskmanagement.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Full Stack</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management System</h3>
+                        <p>Collaborative task management application for teams with real-time updates, user roles, task
+                            tracking, and productivity analytics for efficient project management.</p>
+                        <div class="project-tech">
+                            <span>MERN Stack</span>
+                            <span>JWT Auth</span>
+                            <span>WebSocket</span>
+                            <span>Analytics</span>
+                        </div>
+                        <div class="project-features">📝 Team Collaboration | Real-time Sync | Productivity Stats</div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project7-analytics.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Web Application</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Social Media Analytics Dashboard</h3>
+                        <p>Comprehensive analytics platform for tracking social media performance, engagement metrics,
+                            audience growth, and content performance across multiple platforms.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Python Flask</span>
+                            <span>PostgreSQL</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-features">📈 Multi-Platform Analytics | Engagement Tracking | Reports</div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project8-weather.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Web Development</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather Forecast Application</h3>
+                        <p>Real-time weather application with location-based forecasting, weather alerts, historical
+                            data analysis, and beautiful dark/light theme support.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>OpenWeather API</span>
+                            <span>TailwindCSS</span>
+                            <span>Geolocation</span>
+                        </div>
+                        <div class="project-features">🌤️ Real-time Weather | 14-Day Forecast | Alerts</div>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project9-encryption.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">Desktop Application</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>File Encryption & Decryption Tool</h3>
+                        <p>Secure file encryption application using advanced cryptography algorithms. Supports multiple
+                            file formats with user-friendly interface and quick encryption/decryption.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Cryptography</span>
+                            <span>Tkinter GUI</span>
+                            <span>AES-256</span>
+                        </div>
+                        <div class="project-features">🔐 AES-256 Encryption | Fast Processing | Secure Deletion</div>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/muhaiminulislammukit" target="_blank" class="project-btn">View
+                                Code</a>
+                            <a href="project10-smarthome.html" class="project-live">View Project</a>
+                        </div>
+                        <div class="project-badge">IoT Project</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Home Automation System</h3>
+                        <p>IoT-based home automation platform for controlling lights, temperature, security, and
+                            appliances remotely with mobile app and voice controls.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>MQTT Protocol</span>
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-features">🏠 Remote Control | Voice Commands | Energy Monitoring</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education & Certifications</h2>
+            <div class="education-content">
+                <div class="education-column">
+                    <h3>🎓 Education</h3>
+                    <div class="education-item">
+                        <div class="education-circle"></div>
+                        <div class="education-text">
+                            <h4>BSc in Computer Science & Engineering</h4>
+                            <p>Dhaka International University</p>
+                            <span class="year">2023 – 2027</span>
+                            <span class="degree-type">★ Current Student</span>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle" style="background: linear-gradient(135deg, #eab308, #ef4444);">
+                        </div>
+                        <div class="education-text">
+                            <h4>Diploma in Engineering - Power Technology</h4>
+                            <p>Barisal Polytechnic Institute</p>
+                            <span class="year">Completed</span>
+                            <span class="degree-type">CGPA: 2.96</span>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle" style="background: linear-gradient(135deg, #3b82f6, #22c55e);">
+                        </div>
+                        <div class="education-text">
+                            <h4>Secondary School Certificate (SSC)</h4>
+                            <p>Science Stream | Kalaskathi BM Academy</p>
+                            <span class="year">Completed</span>
+                            <span class="degree-type">CGPA: 4.77</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-column">
+                    <h3>📜 Certifications & Skills</h3>
+                    <div class="education-item">
+                        <div class="education-circle"></div>
+                        <div class="education-text">
+                            <h4>AI/ML Expert Certification</h4>
+                            <p>Phitron</p>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle"></div>
+                        <div class="education-text">
+                            <h4>Extreme Ethical Hacking Course</h4>
+                            <p>Professional Certification</p>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle"></div>
+                        <div class="education-text">
+                            <h4>AWS Cloud Technical Essentials</h4>
+                            <p>Amazon Web Services</p>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle"></div>
+                        <div class="education-text">
+                            <h4>Full Stack Development with MERN</h4>
+                            <p>Programming Hero</p>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle" style="background: linear-gradient(135deg, #ef4444, #22c55e);">
+                        </div>
+                        <div class="education-text">
+                            <h4>Python & Django Backend Developer</h4>
+                            <p>Full Stack Backend Development</p>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-circle" style="background: linear-gradient(135deg, #ef4444, #eab308);">
+                        </div>
+                        <div class="education-text">
+                            <h4>CS Fundamentals</h4>
+                            <p>Phitron</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Accomplishments</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>ICT Olympiad Participant</h3>
+                        <p>Seasons 2 & 3</p>
+                        <span class="achievement-year">2024 - 2025</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>ICT Olympiad Ambassador</h3>
+                        <p>Brand Ambassador & Community Leader</p>
+                        <span class="achievement-year">2024 - Present</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Competitive Programming</h3>
+                        <p>Active on CodeForces & HackerRank</p>
+                        <span class="achievement-year">Ongoing</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Cybersecurity Enthusiast</h3>
+                        <p>TryHackMe & Ethical Hacking Learning</p>
+                        <span class="achievement-year">Ongoing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="leadership">
+        <div class="container">
+            <h2 class="section-title">Leadership & Involvement</h2>
+            <div class="leadership-grid">
+                <div class="leadership-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Executive Member</h3>
+                    <p>DIU Computer Programming Club</p>
+                </div>
+                <div class="leadership-card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Executive Member</h3>
+                    <p>Cyber Security Club, DIU</p>
+                </div>
+                <div class="leadership-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Executive Member</h3>
+                    <p>Robotics Club</p>
+                </div>
+                <div class="leadership-card">
+                    <i class="fas fa-microphone"></i>
+                    <h3>Executive Member</h3>
+                    <p>CSE Speakers Club</p>
+                </div>
+                <div class="leadership-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Arrangement Secretary</h3>
+                    <p>DIU CSE Innovation Club</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Phone</h4>
+                        <p>01823191170</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>muhaiminulislammukit@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Location</h4>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/md-muhaiminul-islam-mukit-103b5a204/" target="_blank"
+                            class="social-icon" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/muhaiminulislammukit" target="_blank" class="social-icon"
+                            title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.facebook.com/emmukit4/" target="_blank" class="social-icon"
+                            title="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.hackerrank.com/profile/muhaiminulislam8" target="_blank"
+                            class="social-icon" title="HackerRank">
+                            <i class="fab fa-hackerrank"></i>
+                        </a>
+                        <a href="https://codeforces.com/profile/muhaiminulislammukit" target="_blank"
+                            class="social-icon" title="CodeForces">
+                            <i class="fas fa-code"></i>
+                        </a>
+                        <a href="https://tryhackme.com/p/muhaiminulislammukit" target="_blank" class="social-icon"
+                            title="TryHackMe">
+                            <i class="fas fa-shield-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form action="https://api.web3forms.com/submit" class="contact-form" method="POST">
+                    <input type="hidden" name="access_key" value="758ba1be-878d-469f-a588-fe3bdfccc0ed">
+                    <input type="hidden" name="to_email" value="muhaiminulislammukit@gmail.com">
+                    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MD Muhaiminul Islam Mukit. All rights reserved.</p>
+            <p>Designed & Developed with <span class="heart">♥</span> by Mukit</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

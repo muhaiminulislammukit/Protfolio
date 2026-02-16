@@ -1,0 +1,30 @@
+PROFILE IMAGE LOCATION & CODE
+================================
+
+IMAGE LOCATION:
+Folder: c:\Users\Lenovo\OneDrive\Desktop\profullo
+File:   profile.jpg
+
+HTML CODE LOCATION (index.html):
+Line 50: <img src="profile.jpg" alt="Profile" class="hero-image">
+
+CURRENT SETUP:
+- Image name: profile.jpg
+- Auto-detection: YES (shows SVG placeholder if image missing)
+- Format: JPEG
+- Location in portfolio folder: ROOT
+
+STATUS: profile.jpg exists (8.4KB)
+
+HOW IT WORKS:
+1. Image file must be in same folder as index.html
+2. Name must be exactly: profile.jpg
+3. Auto-detection script checks for profile.jpg on page load
+4. If found: displays real image
+5. If not found: shows SVG placeholder
+
+TO UPDATE IMAGE:
+1. Replace profile.jpg in portfolio folder
+2. Keep filename as profile.jpg
+3. Refresh browser - image updates automatically!
+
